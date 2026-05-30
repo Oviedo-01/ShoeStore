@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Administrador",
+    "email": "admin@shoestore.com",
+    "contrasena": "admin123",
+    "rol": "ADMIN"
+  },
+  {
+    "id": 3,
+    "nombre": "Luis Estrada",
+    "email": "estradaoviedo@correo.com",
+    "contrasena": "123456",
+    "rol": "CLIENTE"
+  }
+]

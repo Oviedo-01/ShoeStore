@@ -1,0 +1,33 @@
+[
+  {
+    "id": 4,
+    "nombre": "Botas NIKE",
+    "precio": 60000.0,
+    "categoria": "Zapatos",
+    "stock": 0,
+    "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+    "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+    "descuento": 0.0
+  },
+  {
+    "id": 5,
+    "nombre": "Camiseta ID",
+    "precio": 1500000.0,
+    "categoria": "Ropa",
+    "stock": 24,
+    "descripcion": "Camiseta para entrenamento",
+    "imagenRuta": "C:\\Users\\Jesus\\Pictures\\Screenshots\\Captura de pantalla 2024-10-22 151320.png",
+    "descuento": 0.0
+  },
+  {
+    "id": 6,
+    "nombre": "Botas",
+    "precio": 60000.0,
+    "categoria": "Zapatos",
+    "stock": 0,
+    "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+    "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+    "descuento": 25.0,
+    "tipoPromocion": "PORCENTAJE"
+  }
+]

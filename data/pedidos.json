@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 500000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\nuevo-026.webp",
+          "descuento": 0.0
+        },
+        "cantidad": 1,
+        "subtotal": 500000.0
+      }
+    ],
+    "total": 500000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-28",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 2,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 50.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 1,
+        "subtotal": 30000.0
+      }
+    ],
+    "total": 30000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-28",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 3,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 0.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 1,
+        "subtotal": 54000.0
+      }
+    ],
+    "total": 54000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 4,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 0.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 3,
+        "subtotal": 150000.0
+      }
+    ],
+    "total": 150000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 5,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 0.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 2,
+        "subtotal": 60000.0
+      }
+    ],
+    "total": 60000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 6,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 0.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 6,
+        "subtotal": 180000.0
+      }
+    ],
+    "total": 180000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 7,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 10,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 0.0,
+          "tipoPromocion": "2X1"
+        },
+        "cantidad": 10,
+        "subtotal": 300000.0
+      }
+    ],
+    "total": 300000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 8,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 0,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 15.0,
+          "tipoPromocion": "PORCENTAJE"
+        },
+        "cantidad": 9,
+        "subtotal": 459000.0
+      }
+    ],
+    "total": 459000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 9,
+    "usuario": {
+      "id": 2,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 1,
+          "nombre": "Botas NIKE",
+          "precio": 60000.0,
+          "categoria": "Zapatos",
+          "stock": 0,
+          "descripcion": "Zapatillas aerodinamicas para entrenamiento intenso",
+          "imagenRuta": "C:\\Users\\Jesus\\Downloads\\images.jpg",
+          "descuento": 15.0,
+          "tipoPromocion": "PORCENTAJE"
+        },
+        "cantidad": 1,
+        "subtotal": 51000.0
+      }
+    ],
+    "total": 51000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": 10,
+    "usuario": {
+      "id": 3,
+      "nombre": "Luis Estrada",
+      "email": "estradaoviedo@correo.com",
+      "contrasena": "123456",
+      "rol": "CLIENTE"
+    },
+    "items": [
+      {
+        "producto": {
+          "id": 5,
+          "nombre": "Camiseta ID",
+          "precio": 1500000.0,
+          "categoria": "Ropa",
+          "stock": 24,
+          "descripcion": "Camiseta para entrenamento",
+          "imagenRuta": "C:\\Users\\Jesus\\Pictures\\Screenshots\\Captura de pantalla 2024-10-22 151320.png",
+          "descuento": 0.0
+        },
+        "cantidad": 1,
+        "subtotal": 1500000.0
+      }
+    ],
+    "total": 1500000.0,
+    "metodoPago": "Efectivo",
+    "fecha": "2026-05-29",
+    "estado": "PENDIENTE"
+  }
+]
